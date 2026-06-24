@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Netflix - Watch TV Shows Online, Watch Movies Online
+        </title>
+        <link rel="stylesheet" href="style.css">
+        
+         <link
+          rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        />
+    </head>
+    <body>
+        <header>
+            <nav class="navbar">
+                <div class="navbar_netflix">
+                    <img src="netflix_logo.jpg" alt="Netflix Logo" class="netflix_logo">
+                </div>
+
+                <!-- navigation items i.e for dropdown language & button -->
+                 <div class="navbar_nav_items">
+                    <!-- dropdown -->
+                    <div class="nav_item">
+                         
+                        <div class="dropdown_container">
+                            <i class="fa-regular fa-globe globe_icon" style="color: rgb(240, 239, 237);"></i>
+
+                            <select name="language" id="languageSelect" class="language_drop_down">
+                                <option value="english" selected>English</option>
+                                <option value="hindi">Hindi</option>  
+                            </select>   
+
+                        </div>
+                       
+                    </div>
+                    
+                     <div class="nav_item">
+                        <button class="signin_button">Sign In</button>
+                     </div>
+                 </div>
+            </nav>
+   
+        </header>
+
+         <main>
+            <section class="hero">
+                <div class="hero_bg_img_cont">
+                    <img src="netflix_bg.webp" alt="Netflix main section background" class="hero_bg_img"/>
+                </div>
+
+                <!-- making the black layer on top of the image -->
+                 <div class="hero_bg_overlay"></div>
+
+                 <div class="hero_card">
+                    <h1 class="hero_title">
+                        Unlimited movies, shows, <br> and more
+                    </h1>
+                    <h2 class="hero_subtitle">
+                        Starts at ₹149. Cancel at any time.
+                    </h2>
+                    <p class="hero_desc"><nobr>Ready to watch? Enter your email to create or restart your membership.</nobr>
+                    <br> 
+                    <br>
+                        <nobr>
+                        <input type="email" placeholder="Email Address" class="email">
+                        <button class="get_started">Get Started</button>
+                    </nobr>
+                    </p>
+
+                 </div>
+            </section>
+
+            <!-- cards -->
+            <section class="style-cards">
+                <div class="card-1">
+                    <div class="description-1">
+                        <h1>Enjoy on your TV.</h1>
+                        <h3>Watch on smart TVs, PlayStation, Xbox,<br> 
+                             Chromecast, Apple TV, Blu-ray players and more.
+                         </h3>
+                    </div> 
+
+                    <img src="tv.png" alt="TV" class="netflix_tv">
+                    <video class="video-1" autoplay="" playinline="" muted="" loop="" <source src="sec1_video.mp4" type="video/mp4"> </video> 
+
+                </div>
+
+                <div class="card-2">
+                      <img src="mobile.png" alt="mobile" class="mobile_img">
+
+                    <div class="description-2">
+                         <h1>Download your shows to watch offline.</h1>
+                         <h3>Save your favourites easily and always have something to watch.</h3>
+                    </div>
+                   
+                  
+                </div>
+            
+                <div class="card-3">
+                    <div class="description-3">
+                        <h1>Watch everywhere.</h1>
+                        <h3>Stream unlimited movies and TV shows on <br> your phone, tablet, laptop and TV.</h3>
+                     </div>
+                        
+                     <img src="desc.png" alt="Device">
+                   
+                </div>
+            </section>
+ 
+         </main>
+    </body>
+</html>
